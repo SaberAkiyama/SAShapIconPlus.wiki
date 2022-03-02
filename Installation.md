@@ -7,3 +7,9 @@ First, click on Release page (1)
 Expand "Assets" (2) and click ```SA.ShapIcon+.(version).rmskin``` (3)
 
 ![Release3](https://github.com/SaberAkiyama/SAShapIconPlus/blob/v5.0.0-beta.1/%40GitHub_Resouces/Release3.png)
+
+---
+
+Second, after download it, click the current install from your Downloads folder, click "Advanced" button (4), uncheck "Backup skins" (5) and click "Install"
+
+![Release4](https://github.com/SaberAkiyama/SAShapIconPlus/blob/v5.0.0-beta.1/%40GitHub_Resouces/Release4.png)
