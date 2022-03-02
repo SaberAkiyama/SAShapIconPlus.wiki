@@ -6,4 +6,4 @@ First, click on Release page (1)
 
 Expand "Assets" (2) and click ```SA.ShapIcon+.(version).rmskin``` (3)
 
-![Release2](https://github.com/SaberAkiyama/SAShapIconPlus/blob/v5.0.0-beta.1/%40GitHub_Resouces/Release2.png)
+![Release3](https://github.com/SaberAkiyama/SAShapIconPlus/blob/v5.0.0-beta.1/%40GitHub_Resouces/Release3.png)
