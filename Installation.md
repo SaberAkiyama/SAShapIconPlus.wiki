@@ -1,3 +1,9 @@
 ### How to install SA ShapIcon+ expansion pack from the original SA ShapIcon folder
 
-First, click on [Release](https://github.com/SaberAkiyama/SAShapIconPlus/releases) page, expand "Assets" and click ```SA.ShapIcon+.(version).rmskin```
+First, click on Release page (1)
+
+![Release](https://github.com/SaberAkiyama/SAShapIconPlus/blob/v5.0.0-beta.1/%40GitHub_Resouces/Release.png) 
+
+Expand "Assets" (2) and click ```SA.ShapIcon+.(version).rmskin``` (3)
+
+![Release2](https://github.com/SaberAkiyama/SAShapIconPlus/blob/v5.0.0-beta.1/%40GitHub_Resouces/Release2.png)
