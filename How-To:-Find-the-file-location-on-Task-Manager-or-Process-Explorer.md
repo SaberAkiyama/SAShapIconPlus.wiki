@@ -1,31 +1,17 @@
 **HOW TO:** Find the file location on Task Manager or Process Explorer
 
-**REMINDER:** Some of the icons didn't launch the app, causing the app to be in the OneDrive folder.
-
-For example, like this one. You see the check mark symbol in the bottom left corner of the icon, was on OneDrive folder. It's because it didn't appear on command line.
-
-<img src="https://github.com/SaberAkiyama/SAShapIconPlus/blob/main/%40GitHub_Resouces/OneDrive%20Check.png">
-<br>
-<br>
-
-I **highly recommend** turn off, disabled or uninstall OneDrive, because it autosaves game files, etc.
-
-Learn more in the link here: https://support.microsoft.com/en-us/office/turn-off-disable-or-uninstall-onedrive-f32a17ce-3336-40fe-9c38-6efb09f944b0
-
----
-
 ## Task Manager
 
 First, right click on the Taskbar and click "Task Manager".
 
-Inside the Task Manager, click the "Details" tab, right click on the ```Name``` column and click "Select columns".
+Inside the Task Manager, click the ```Details``` tab, right click on the ```Name``` column and click ```Select columns```.
 
 <img src="https://github.com/SaberAkiyama/SAShapIconPlus/blob/main/%40GitHub_Resouces/Task%20Manager%20Details.png" width="500">
 <br>
 <br>
 
 
-Scroll down until the word "Command line", check it and click the OK button.
+Scroll down until the word ```Command line```, check it and click the ```OK``` button.
 
 <img src="https://github.com/SaberAkiyama/SAShapIconPlus/blob/main/%40GitHub_Resouces/Task%20Manager%20Column.png" height="300">
 <br>
@@ -80,3 +66,18 @@ You can see highlights on the Command line dialog box on the Image tab.
 <br>
 
 **Pro Tip:** Press the "Alt + Tab" button while playing a game. If the game had a full screen mode.
+
+---
+## Turn off, disabled or uninstall OneDrive
+
+**REMINDER:** Some of the icons didn't launch the app, causing the app to be in the OneDrive folder.
+
+For example, like this one. You see the check mark symbol in the bottom left corner of the icon, was on OneDrive folder. It's because it didn't appear on command line.
+
+<img src="https://github.com/SaberAkiyama/SAShapIconPlus/blob/main/%40GitHub_Resouces/OneDrive%20Check.png">
+<br>
+<br>
+
+I **highly recommend** turn off, disabled or uninstall OneDrive, because it autosaves game files, etc.
+
+Learn more in the link here: https://support.microsoft.com/en-us/office/turn-off-disable-or-uninstall-onedrive-f32a17ce-3336-40fe-9c38-6efb09f944b0
