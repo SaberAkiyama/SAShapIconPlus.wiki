@@ -1,5 +1,19 @@
 **HOW TO:** Find the file location on Task Manager or Process Explorer
 
+**REMINDER:** Some of the icons didn't launch the app, causing the app to be in the OneDrive folder.
+
+For example, like this one. You see the check mark symbol in the bottom left corner of the icon, was on OneDrive folder. It's because it didn't appear on command line.
+
+<img src="https://github.com/SaberAkiyama/SAShapIconPlus/blob/main/%40GitHub_Resouces/OneDrive%20Check.png">
+<br>
+<br>
+
+I **highly recommend** turn off, disabled or uninstall OneDrive, because it autosaves game files, etc.
+
+Learn more in the link here: https://support.microsoft.com/en-us/office/turn-off-disable-or-uninstall-onedrive-f32a17ce-3336-40fe-9c38-6efb09f944b0
+
+---
+
 ## Task Manager
 
 First, right click on the Taskbar and click "Task Manager".
@@ -66,17 +80,3 @@ You can see highlights on the Command line dialog box on the Image tab.
 <br>
 
 **Pro Tip:** Press the "Alt + Tab" button while playing a game. If the game had a full screen mode.
-
----
-
-**REMINDER:** Some of the icons didn't launch the app, causing the app to be in the OneDrive folder.
-
-For example, like this one. You see the check mark symbol in the bottom left corner of the icon, was on OneDrive folder. It's because it didn't appear on command line.
-
-<img src="https://github.com/SaberAkiyama/SAShapIconPlus/blob/main/%40GitHub_Resouces/OneDrive%20Check.png">
-<br>
-<br>
-
-I **highly recommend** turn off, disabled or uninstall OneDrive, because it autosaves game files, etc.
-
-Learn more in the link here: https://support.microsoft.com/en-us/office/turn-off-disable-or-uninstall-onedrive-f32a17ce-3336-40fe-9c38-6efb09f944b0
