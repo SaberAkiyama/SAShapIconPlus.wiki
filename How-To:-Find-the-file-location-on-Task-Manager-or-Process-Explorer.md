@@ -1,6 +1,6 @@
 **HOW TO:** Find the file location on Task Manager or Process Explorer
 
-### Task Manager
+## Task Manager
 
 First, right click on the Taskbar and click "Task Manager".
 
@@ -25,7 +25,7 @@ You can see the Command line column on Details.
 
 ---
 
-### Process Explorer
+## Process Explorer
 
 Also, there is an alternative to Task Manager. It is Process Explorer. It's a third-party app called Task Manager.
 
