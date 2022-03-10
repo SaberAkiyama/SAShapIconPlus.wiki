@@ -70,7 +70,7 @@ You can see highlights on the Command line dialog box on the Image tab.
 ---
 ## Turn off, disabled or uninstall OneDrive
 
-**REMINDER:** Some of the icons didn't launch the app, causing the app to be in the OneDrive folder.
+Some of the icons didn't launch the app, causing the app to be in the OneDrive folder.
 
 For example, like this one. You see the check mark symbol in the bottom left corner of the icon, was on OneDrive folder. It's because it didn't appear on command line.
 
