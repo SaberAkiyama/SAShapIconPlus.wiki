@@ -1,5 +1,3 @@
-### Find the Discord app the on Desktop version
-
 First, press ```Win + R``` button, type ```%localappdata%``` and click the ```OK``` or ```Enter``` button. See in this picture below.
 
 <img src="https://github.com/SaberAkiyama/SAShapIconPlus/blob/main/%40GitHub_Resouces/Run.png" height="200">
