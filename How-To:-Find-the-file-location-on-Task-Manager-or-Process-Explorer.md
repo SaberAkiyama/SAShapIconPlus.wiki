@@ -27,7 +27,7 @@ You can see the Command line column on Details.
 
 ## Process Explorer
 
-Also, there is an alternative to Task Manager. It is Process Explorer. It's a third-party app called Task Manager.
+There is an alternative from Task Manager. It is Process Explorer. It's a third-party of Task Manager.
 
 All you have to do is link this: https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer
 
