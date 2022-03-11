@@ -41,19 +41,15 @@ If you have WinRAR or 7zip compress app, you are good to go. On the next one.
 
 Second, right click on "ProcessExplorer.zip" file and click ```Extract to ProcessExplorer\``` as a folder
 
-There are three Process Explorer apps, if you want a 32-bit version, click ```procexp```. Or if you have a 64-bit version, click ```procexp64```. But do not run ```procexp64a```, because, I'd tried to test it but it cannot run.
+There are two Process Explorer apps, if you want a 32-bit version, click ```procexp```. Or if you have a 64-bit version, click ```procexp64```. Before that, right click the Process Explorer and click ```Run as Administrator``` and click ```Yes```. This is allow to administration for this process.
 
-If you want to logon and hide when minimized, open ```procexp``` or ```procexp64``` depending on whether you have a 32 or 64 bit version.
-
-Next, click "Options" and click ```Run At Logon``` and ```Hide When Minimized```
+If you want to logon and hide when minimized, open ```procexp``` or ```procexp64``` depending on whether you have a 32 or 64 bit version. Click "Options" and click ```Run At Logon``` and ```Hide When Minimized```
 
 <img src="https://github.com/SaberAkiyama/SAShapIconPlus/blob/main/%40GitHub_Resouces/PE%20Logon%20Minimize.png" height="300">
 <br>
 <br>
 
-Unlike Task Manager, there is a command line.
-
-Right click on ```chrome.exe``` (for example in this picture), and click ```Properties...```
+Unlike Task Manager, there is a command line. Right click on ```chrome.exe``` (for example in this picture), and click ```Properties...```
 
 <img src="https://github.com/SaberAkiyama/SAShapIconPlus/blob/main/%40GitHub_Resouces/PE%20Properties.png" height="400">
 <br>
