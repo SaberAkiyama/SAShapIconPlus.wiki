@@ -14,5 +14,5 @@ Third, right-click on the Discord skin icon of SA ShapIcon, and click "Open Sett
 
 Finally, click the Discord skin icon, and it works.
 
-## REMINDER:
+**REMINDER:**
 This is the stable release version of Discord only. I'd tried to add it from the Beta or Dev/Canary release of this app, but it didn't appear in the AppData folder or the command line.
